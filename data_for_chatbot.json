@@ -1,0 +1,190 @@
+{
+  "vendors": [
+    {
+      "_id": "VND001",
+      "name": "Rohith Events",
+      "email": "rohith.events@gmail.com",
+      "status": "Approved",
+      "joined_date": "2024-10-15",
+      "total_services": 4,
+      "total_bookings": 35,
+      "last_login": "2025-10-21T10:00:00Z"
+    },
+    {
+      "_id": "VND002",
+      "name": "Elegant Moments Decor",
+      "email": "contact@elegantmoments.com",
+      "status": "Approved",
+      "joined_date": "2025-02-05",
+      "total_services": 3,
+      "total_bookings": 28,
+      "last_login": "2025-10-20T09:45:00Z"
+    },
+    {
+      "_id": "VND003",
+      "name": "SkyLight Photography",
+      "email": "skylightphoto@gmail.com",
+      "status": "Approved",
+      "joined_date": "2024-12-20",
+      "total_services": 2,
+      "total_bookings": 40,
+      "last_login": "2025-10-22T12:15:00Z"
+    },
+    {
+      "_id": "VND004",
+      "name": "Royal Catering Services",
+      "email": "royalcatering@gmail.com",
+      "status": "Pending",
+      "joined_date": "2025-09-18",
+      "total_services": 2,
+      "total_bookings": 0,
+      "last_login": "2025-09-18T10:00:00Z"
+    },
+    {
+      "_id": "VND005",
+      "name": "Lightwave DJ & Sound",
+      "email": "lightwave.dj@gmail.com",
+      "status": "Approved",
+      "joined_date": "2024-11-10",
+      "total_services": 3,
+      "total_bookings": 50,
+      "last_login": "2025-10-21T20:10:00Z"
+    }
+  ],
+  "services": [
+    {
+      "_id": "SRV001",
+      "vendor_id": "VND001",
+      "name": "Wedding Photography",
+      "description": "Professional photography for weddings and receptions.",
+      "price": 15000,
+      "status": "Approved",
+      "category": "Photography",
+      "created_at": "2024-11-01"
+    },
+    {
+      "_id": "SRV002",
+      "vendor_id": "VND001",
+      "name": "Birthday Decoration",
+      "description": "Balloon, floral, and theme decoration for birthdays.",
+      "price": 7000,
+      "status": "Approved",
+      "category": "Decoration",
+      "created_at": "2025-01-15"
+    },
+    {
+      "_id": "SRV003",
+      "vendor_id": "VND001",
+      "name": "Catering Service",
+      "description": "Veg and Non-Veg catering for all events.",
+      "price": 12000,
+      "status": "Pending",
+      "category": "Catering",
+      "created_at": "2025-09-01"
+    },
+    {
+      "_id": "SRV004",
+      "vendor_id": "VND001",
+      "name": "DJ Setup",
+      "description": "Music and lighting setup for parties.",
+      "price": 10000,
+      "status": "Approved",
+      "category": "Music",
+      "created_at": "2025-03-05"
+    },
+    {
+      "_id": "SRV005",
+      "vendor_id": "VND002",
+      "name": "Floral Stage Decor",
+      "description": "Elegant flower-based stage decorations.",
+      "price": 14000,
+      "status": "Approved",
+      "category": "Decoration",
+      "created_at": "2025-03-10"
+    },
+    {
+      "_id": "SRV006",
+      "vendor_id": "VND002",
+      "name": "Theme Decoration",
+      "description": "Thematic setup for weddings and parties.",
+      "price": 18000,
+      "status": "Approved",
+      "category": "Decoration",
+      "created_at": "2025-04-15"
+    },
+    {
+      "_id": "SRV007",
+      "vendor_id": "VND003",
+      "name": "Pre-Wedding Photoshoot",
+      "description": "Outdoor pre-wedding photography package.",
+      "price": 25000,
+      "status": "Approved",
+      "category": "Photography",
+      "created_at": "2025-02-20"
+    },
+    {
+      "_id": "SRV008",
+      "vendor_id": "VND003",
+      "name": "Event Videography",
+      "description": "Full HD video coverage of events.",
+      "price": 20000,
+      "status": "Approved",
+      "category": "Videography",
+      "created_at": "2025-01-10"
+    },
+    {
+      "_id": "SRV009",
+      "vendor_id": "VND005",
+      "name": "DJ Night Setup",
+      "description": "Full sound and light system for parties.",
+      "price": 13000,
+      "status": "Approved",
+      "category": "Music",
+      "created_at": "2024-12-12"
+    },
+    {
+      "_id": "SRV010",
+      "vendor_id": "VND005",
+      "name": "Corporate Event Sound System",
+      "description": "Professional sound setup for corporate events.",
+      "price": 20000,
+      "status": "Approved",
+      "category": "Music",
+      "created_at": "2025-05-01"
+    }
+  ],
+  "bookings": [
+    { "_id": "BKG001", "vendor_id": "VND001", "service_id": "SRV001", "user_name": "Priya Sharma", "date": "2025-10-25", "status": "Pending", "price": 15000 },
+    { "_id": "BKG002", "vendor_id": "VND001", "service_id": "SRV002", "user_name": "Rajesh Kumar", "date": "2025-10-27", "status": "Accepted", "price": 7000 },
+    { "_id": "BKG003", "vendor_id": "VND001", "service_id": "SRV004", "user_name": "Suma Reddy", "date": "2025-09-20", "status": "Rejected", "price": 10000 },
+    { "_id": "BKG004", "vendor_id": "VND001", "service_id": "SRV001", "user_name": "Arjun Verma", "date": "2025-08-05", "status": "Accepted", "price": 15000 },
+    { "_id": "BKG005", "vendor_id": "VND001", "service_id": "SRV006", "user_name": "Neha Gupta", "date": "2025-09-15", "status": "Accepted", "price": 18000 },
+    { "_id": "BKG006", "vendor_id": "VND001", "service_id": "SRV005", "user_name": "Aditya Jain", "date": "2025-10-02", "status": "Pending", "price": 14000 },
+    { "_id": "BKG007", "vendor_id": "VND003", "service_id": "SRV007", "user_name": "Sneha Patel", "date": "2025-10-01", "status": "Accepted", "price": 25000 },
+    { "_id": "BKG008", "vendor_id": "VND003", "service_id": "SRV008", "user_name": "Manish Reddy", "date": "2025-09-10", "status": "Accepted", "price": 20000 },
+    { "_id": "BKG009", "vendor_id": "VND003", "service_id": "SRV009", "user_name": "Deepak Rao", "date": "2025-10-12", "status": "Accepted", "price": 13000 },
+    { "_id": "BKG010", "vendor_id": "VND003", "service_id": "SRV010", "user_name": "Harini N", "date": "2025-10-19", "status": "Pending", "price": 20000 }
+  ],
+  "accepted": [
+    { "_id": "BKG001", "vendor_id": "VND001", "service_id": "SRV001", "user_name": "Priya Sharma", "date": "2025-01-12", "status": "Accepted", "price": 15000, "created_at": "2025-01-02" },
+    { "_id": "BKG002", "vendor_id": "VND001", "service_id": "SRV002", "user_name": "Rahul Mehta", "date": "2025-01-15", "status": "Accepted", "price": 8000, "created_at": "2025-01-04" },
+    { "_id": "BKG003", "vendor_id": "VND001", "service_id": "SRV004", "user_name": "Anjali Gupta", "date": "2025-02-05", "status": "Accepted", "price": 12000, "created_at": "2025-01-29" },
+    { "_id": "BKG004", "vendor_id": "VND002", "service_id": "SRV005", "user_name": "Ravi Teja", "date": "2025-02-09", "status": "Accepted", "price": 9000, "created_at": "2025-01-31" },
+    { "_id": "BKG005", "vendor_id": "VND002", "service_id": "SRV006", "user_name": "Sneha Reddy", "date": "2025-02-14", "status": "Accepted", "price": 7000, "created_at": "2025-02-01" },
+    { "_id": "BKG006", "vendor_id": "VND001", "service_id": "SRV001", "user_name": "Deepak Yadav", "date": "2025-02-22", "status": "Accepted", "price": 15000, "created_at": "2025-02-10" },
+    { "_id": "BKG007", "vendor_id": "VND003", "service_id": "SRV009", "user_name": "Kiran Kumar", "date": "2025-03-03", "status": "Accepted", "price": 9500, "created_at": "2025-02-25" },
+    { "_id": "BKG008", "vendor_id": "VND003", "service_id": "SRV010", "user_name": "Harsha Vardhan", "date": "2025-03-10", "status": "Accepted", "price": 11000, "created_at": "2025-02-28" },
+    { "_id": "BKG009", "vendor_id": "VND004", "service_id": "SRV012", "user_name": "Pooja Sharma", "date": "2025-03-16", "status": "Accepted", "price": 13000, "created_at": "2025-03-02" },
+    { "_id": "BKG010", "vendor_id": "VND001", "service_id": "SRV004", "user_name": "Siddharth Jain", "date": "2025-03-19", "status": "Accepted", "price": 12000, "created_at": "2025-03-10" }
+  ],
+  "calendar": [
+    { "_id": "CAL001", "vendor_id": "VND001", "date": "2025-10-26", "status": "Frozen", "reason": "Personal event" },
+    { "_id": "CAL002", "vendor_id": "VND001", "date": "2025-11-01", "status": "Frozen", "reason": "Already booked for another client" },
+    { "_id": "CAL003", "vendor_id": "VND001", "date": "2025-11-05", "status": "Available" },
+    { "_id": "CAL004", "vendor_id": "VND002", "date": "2025-10-22", "status": "Frozen", "reason": "Venue maintenance" },
+    { "_id": "CAL005", "vendor_id": "VND002", "date": "2025-10-30", "status": "Available" },
+    { "_id": "CAL006", "vendor_id": "VND003", "date": "2025-10-18", "status": "Frozen", "reason": "Bulk booking" },
+    { "_id": "CAL007", "vendor_id": "VND005", "date": "2025-10-24", "status": "Available" },
+    { "_id": "CAL008", "vendor_id": "VND005", "date": "2025-10-29", "status": "Frozen", "reason": "Stage upgrade" }
+  ]
+}
